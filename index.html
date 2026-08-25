@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe App</title>
+</head>
+<body>
+    <h1>My Recipe App</h1>
+    <form onsubmit="seeRecipe(); return false;">
+        <label>Recipe:</label>
+        <input type="text" name="recipeName" id="recipeName" placeholder="Enter meal name">
+
+        <button type="submit">See Recipe</button>
+        <br><br>
+
+        <div id="recipe"></div>
+    </form>
+
+    <script src="./index.js"></script>
+</body>
+</html>
